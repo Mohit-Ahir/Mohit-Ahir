@@ -1,6 +1,6 @@
 # Hi, I’m Mohit Ahir 👋
 
-I’m an MCA student developing a understanding of application design and database systems through structured academic work and practical project experience.
+I’m a MCA student developing a understanding of application design and database systems through structured academic work and practical project experience.
 
 ---
 
