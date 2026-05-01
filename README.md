@@ -1,4 +1,4 @@
-# Hi, I’m Mohit Ahir 👋
+# Hi, I’m Mohit Yadav 👋
 
 I’m a MCA student developing a understanding of application design and database systems through structured academic work and practical project experience.
 
