@@ -7,11 +7,8 @@ I’m a MCA student developing a understanding of application design and databas
 ## 💻 Technical Exposure & Learning Areas
 
 ### Programming & Backend (Learning Stage)
-- Academic and practice experience with **C# and ASP.NET Web Forms**
+
 - Strong foundation in **Java fundamentals and OOP concepts**
-- Backend scripting experience using **PHP**
-- Currently learning **Node.js and Express.js**
-- Basic programming exposure to **Python**
 
 ### Databases & Data Handling
 - Hands-on practice with:
