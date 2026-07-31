@@ -74,8 +74,8 @@ I'm actively seeking **Flutter Developer** and **QA Engineer** opportunities whe
 
 ## 🌐 Connect With Me
 
-- 💼 LinkedIn: www.linkedin.com/in/mohit-ahir-3a97a9249
-- 📧 Email: your-email@example.com
+- 💼 LinkedIn: www.linkedin.com/in/mohit-yadav-3a97a9249
+- 📧 Email: mryadav752@gmail.com
 
 ---
 
